@@ -113,7 +113,7 @@ Future<int> generate(List<String> args) async {
 // https://pub.dev/packages/dart_pubspec_licenses
 
 /// This package.
-const thisPackage = _${deps.package.name};
+// const thisPackage = _${deps.package.name};
 
 /// All dependencies including transitive dependencies.
 const allDependencies = <Package>[
