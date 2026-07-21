@@ -3,6 +3,7 @@ description: A library to make it easy to extract OSS license information from D
 version: 3.2.0
 homepage: https://github.com/espresso3389/flutter_oss_licenses/tree/master/packages/dart_pubspec_licenses
 repository: https://github.com/espresso3389/flutter_oss_licenses
+publish_to: none
 
 environment:
   sdk: ">=3.9.0 <4.0.0"
@@ -18,6 +19,9 @@ dependencies:
   args: ^2.7.0
   # To make it compatible with Flutter 3.35.x, we should stick to pana 0.22.20
   pana:
+    git:
+      url: https://github.com/infradise/pana.git
+      ref: keyscope
 
 dev_dependencies:
   lints: ^6.1.0
